@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contattaci — Accademia Atena</title>
+<link rel="icon" href="https://www.accademiaatena.it/favicon-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+
+<nav class="navbar" id="navbar"><div class="container"><a href="index.html" class="nav-logo"><img src="https://www.accademiaatena.it/images/logo.png" alt="Accademia Atena" style="height:36px"></a><ul class="nav-links" id="navLinks"><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="le-menti.html">Le menti</a></li><li><a href="corsi.html">Corsi</a></li><li><a href="calendario.html">Calendario</a></li><li><a href="recensioni.html">Recensioni</a></li><li><a href="contattaci.html" class="active">Contatti</a></li></ul><a href="tel:+393894559363" class="btn btn-primary nav-cta desktop-only">Chiama ora</a><button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
+
+<section class="page-hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="container">
+    <div class="section-label reveal">Contatti</div>
+    <h1 class="reveal"><span class="gradient-text">Contattaci</span></h1>
+    <p class="subtitle reveal reveal-delay-1">Fissa direttamente una chiamata per chiarire ogni dubbio o richiesta sui nostri corsi.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+  <div class="container">
+    <div class="contact-grid">
+      <!-- FORM -->
+      <div class="reveal">
+        <h2 style="margin-bottom:8px;">Scrivici</h2>
+        <p class="text-secondary" style="margin-bottom:32px;">Compila il form e ti rispondiamo entro 24 ore.</p>
+        <form class="contact-form" onsubmit="event.preventDefault();alert('Form inviato! (demo)');">
+          <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Il tuo nome" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="La tua email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Messaggio</label>
+            <textarea id="message" name="message" placeholder="Come possiamo aiutarti?" required></textarea>
+          </div>
+          <div class="form-checkbox">
+            <input type="checkbox" id="privacy" required>
+            <label for="privacy">Ho letto e accetto la <a href="https://www.iubenda.com/privacy-policy/81500105" target="_blank" style="color:var(--accent-2);">Privacy Policy</a>.</label>
+          </div>
+          <div class="form-checkbox">
+            <input type="checkbox" id="marketing">
+            <label for="marketing">Acconsento a ricevere comunicazioni di marketing.</label>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top:8px;">Invia messaggio</button>
+        </form>
+      </div>
+
+      <!-- INFO -->
+      <div class="reveal reveal-delay-1">
+        <h2 style="margin-bottom:32px;">Oppure chiamaci</h2>
+
+        <div class="glass-static" style="padding:32px;border-radius:var(--radius-md);margin-bottom:24px;">
+          <h3 style="margin-bottom:12px;">Roma, Online e altre zone</h3>
+          <a href="tel:+393894559363" style="font-size:1.4rem;font-weight:700;color:var(--accent-2);text-decoration:none;display:block;margin-bottom:8px;">+39 389 455 9363</a>
+          <p class="text-secondary text-sm">Via Tommaso Salvini 31C-31D, 00197 Roma RM</p>
+          <div style="margin-top:16px;display:flex;gap:12px;">
+            <a href="tel:+393894559363" class="btn btn-primary btn-sm">&#x1f4de; Chiama</a>
+            <a href="https://wa.me/393894559363" target="_blank" class="btn btn-whatsapp btn-sm">&#x1f4ac; WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="glass-static" style="padding:32px;border-radius:var(--radius-md);margin-bottom:24px;">
+          <h3 style="margin-bottom:12px;">Milano</h3>
+          <a href="tel:+393931360565" style="font-size:1.4rem;font-weight:700;color:var(--accent-3);text-decoration:none;display:block;margin-bottom:8px;">+39 393 136 0565</a>
+          <p class="text-secondary text-sm">BDC School, Via dei Fontanili 1A, Milano</p>
+          <div style="margin-top:16px;display:flex;gap:12px;">
+            <a href="tel:+393931360565" class="btn btn-primary btn-sm">&#x1f4de; Chiama</a>
+            <a href="https://wa.me/393931360565" target="_blank" class="btn btn-whatsapp btn-sm">&#x1f4ac; WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="glass-static" style="padding:32px;border-radius:var(--radius-md);">
+          <h3 style="margin-bottom:12px;">Email</h3>
+          <a href="mailto:info@accademiaatena.it" style="font-size:1.1rem;font-weight:600;color:var(--accent-2);text-decoration:none;">info@accademiaatena.it</a>
+          <p class="text-secondary text-sm" style="margin-top:8px;">PEC: accademia.atenasrl@legalmail.it</p>
+        </div>
+
+        <!-- Google Maps embed -->
+        <div style="margin-top:24px;border-radius:var(--radius-md);overflow:hidden;border:1px solid var(--glass-border);">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2969.9!2d12.4942!3d41.9282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sVia+Tommaso+Salvini+31C%2C+Roma!5e0!3m2!1sit!2sit!4v1" width="100%" height="200" style="border:0;" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="nav-logo"><img src="https://www.accademiaatena.it/images/logo.png" alt="Accademia Atena" style="height:30px"></a><p>La prima scuola per la mente in Italia.</p><div class="footer-socials"><a href="https://www.instagram.com/accademiaatena" target="_blank">IG</a><a href="https://www.tiktok.com/@accademiaatena" target="_blank">TK</a><a href="https://youtube.com/@accademiaatena" target="_blank">YT</a><a href="https://www.linkedin.com/company/accademia-atena" target="_blank">LI</a><a href="https://www.facebook.com/profile.php?id=61579446926749" target="_blank">FB</a></div></div><div><h4>Percorsi</h4><ul class="footer-links"><li><a href="corsi.html">La mente che impara</a></li><li><a href="corsi.html">La mente che riflette</a></li><li><a href="corsi.html">La mente che ricorda</a></li></ul></div><div><h4>Accademia</h4><ul class="footer-links"><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="le-menti.html">Le menti</a></li><li><a href="recensioni.html">Recensioni</a></li></ul></div><div><h4>Contatti</h4><ul class="footer-links"><li><a href="tel:+393894559363">Roma: +39 389 455 9363</a></li><li><a href="tel:+393931360565">Milano: +39 393 136 0565</a></li><li><a href="mailto:info@accademiaatena.it">info@accademiaatena.it</a></li></ul></div></div><div class="footer-bottom"><p>&copy; 2026 Accademia Atena srl &mdash; P.IVA 18075151003</p><div><a href="https://www.iubenda.com/privacy-policy/81500105" target="_blank">Privacy</a> &middot; <a href="modulistica.html">Modulistica</a></div></div></div></footer>
+
+<script src="shared.js"></script>
+</body>
+</html>

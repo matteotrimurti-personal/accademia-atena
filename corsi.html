@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corsi — Accademia Atena</title>
+<link rel="icon" href="https://www.accademiaatena.it/favicon-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+
+<nav class="navbar" id="navbar"><div class="container"><a href="index.html" class="nav-logo"><img src="https://www.accademiaatena.it/images/logo.png" alt="Accademia Atena" style="height:36px"></a><ul class="nav-links" id="navLinks"><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="le-menti.html">Le menti</a></li><li><a href="corsi.html" class="active">Corsi</a></li><li><a href="calendario.html">Calendario</a></li><li><a href="recensioni.html">Recensioni</a></li><li><a href="contattaci.html">Contatti</a></li></ul><a href="tel:+393894559363" class="btn btn-primary nav-cta desktop-only">Chiama ora</a><button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
+
+<section class="page-hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="container">
+    <div class="section-label reveal">I corsi</div>
+    <h1 class="reveal">Scegli il tuo <span class="gradient-text">percorso</span></h1>
+    <p class="subtitle reveal reveal-delay-1">Corsi trimestrali da 10 lezioni e weekend intensivi. Roma, Milano e Online. Max 10-20 posti per classe.</p>
+  </div>
+</section>
+
+<!-- FILTERS + COURSES -->
+<section>
+  <div class="container">
+    <div class="section-label reveal">Corsi trimestrali</div>
+    <h2 class="reveal">Trimestre <span class="gradient-text">Marzo - Giugno 2026</span></h2>
+    <p class="text-secondary reveal" style="margin-top:8px;">10 lezioni settimanali pomeridiane. Max 10 posti per classe. 450 EUR.</p>
+
+    <div class="course-filters reveal" style="margin-top:32px;">
+      <button class="filter-btn active" data-filter="all">Tutti</button>
+      <button class="filter-btn" data-filter="roma">Roma</button>
+      <button class="filter-btn" data-filter="milano">Milano</button>
+    </div>
+
+    <div class="courses-grid" style="margin-top:24px;">
+      <!-- ROMA -->
+      <div class="glass course-card reveal" data-type="impara" data-location="roma">
+        <span class="course-badge badge-roma">Roma</span>
+        <h3>La mente che impara</h3>
+        <p class="text-secondary text-sm">Tecniche di memoria + metodo di studio</p>
+        <div class="course-meta">
+          <span>&#x1f393; Elementari 8-10</span>
+          <span>&#x1f552; Lun 17:15 o Mer 17:15</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+      <div class="glass course-card reveal" data-type="riflette" data-location="roma">
+        <span class="course-badge badge-roma">Roma</span>
+        <h3>La mente che riflette</h3>
+        <p class="text-secondary text-sm">Logica, pensiero critico, comunicazione</p>
+        <div class="course-meta">
+          <span>&#x1f393; Elementari 8-10</span>
+          <span>&#x1f552; Gio 17:15</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+      <div class="glass course-card reveal" data-type="impara" data-location="roma">
+        <span class="course-badge badge-roma">Roma</span>
+        <h3>La mente che impara</h3>
+        <p class="text-secondary text-sm">Tecniche di memoria + metodo di studio</p>
+        <div class="course-meta">
+          <span>&#x1f393; Medie 11-13</span>
+          <span>&#x1f552; Gio 15:30 o Ven 15:30</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+      <div class="glass course-card reveal" data-type="riflette" data-location="roma">
+        <span class="course-badge badge-roma">Roma</span>
+        <h3>La mente che riflette</h3>
+        <p class="text-secondary text-sm">Logica, pensiero critico, comunicazione</p>
+        <div class="course-meta">
+          <span>&#x1f393; Medie 11-13</span>
+          <span>&#x1f552; Mar 17:15 o Mer 15:30</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+      <div class="glass course-card reveal" data-type="impara" data-location="roma">
+        <span class="course-badge badge-roma">Roma</span>
+        <h3>La mente che impara</h3>
+        <p class="text-secondary text-sm">Tecniche di memoria + metodo di studio</p>
+        <div class="course-meta">
+          <span>&#x1f393; Superiori 14-18</span>
+          <span>&#x1f552; Mar 15:30 o Ven 17:15</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+      <div class="glass course-card reveal" data-type="riflette" data-location="roma">
+        <span class="course-badge badge-roma">Roma</span>
+        <h3>La mente che riflette</h3>
+        <p class="text-secondary text-sm">Logica, pensiero critico, comunicazione</p>
+        <div class="course-meta">
+          <span>&#x1f393; Superiori 14-18</span>
+          <span>&#x1f552; Lun 15:30</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+
+      <!-- MILANO -->
+      <div class="glass course-card reveal" data-type="impara" data-location="milano">
+        <span class="course-badge badge-milano">Milano</span>
+        <h3>La mente che impara</h3>
+        <p class="text-secondary text-sm">Tecniche di memoria + metodo di studio</p>
+        <div class="course-meta">
+          <span>&#x1f393; Elementari 8-10</span>
+          <span>&#x1f552; Lun 16:15 o Ven 17:45</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+      <div class="glass course-card reveal" data-type="riflette" data-location="milano">
+        <span class="course-badge badge-milano">Milano</span>
+        <h3>La mente che riflette</h3>
+        <p class="text-secondary text-sm">Logica, pensiero critico, comunicazione</p>
+        <div class="course-meta">
+          <span>&#x1f393; Elementari 8-10</span>
+          <span>&#x1f552; Mer 17:45</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+      <div class="glass course-card reveal" data-type="impara" data-location="milano">
+        <span class="course-badge badge-milano">Milano</span>
+        <h3>La mente che impara</h3>
+        <p class="text-secondary text-sm">Tecniche di memoria + metodo di studio</p>
+        <div class="course-meta">
+          <span>&#x1f393; Medie 11-13</span>
+          <span>&#x1f552; Mar 17:45 o Mer 16:15</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+      <div class="glass course-card reveal" data-type="riflette" data-location="milano">
+        <span class="course-badge badge-milano">Milano</span>
+        <h3>La mente che riflette</h3>
+        <p class="text-secondary text-sm">Logica, pensiero critico, comunicazione</p>
+        <div class="course-meta">
+          <span>&#x1f393; Medie 11-13</span>
+          <span>&#x1f552; Gio 17:45 o Ven 16:15</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+      <div class="glass course-card reveal" data-type="impara" data-location="milano">
+        <span class="course-badge badge-milano">Milano</span>
+        <h3>La mente che impara</h3>
+        <p class="text-secondary text-sm">Tecniche di memoria + metodo di studio</p>
+        <div class="course-meta">
+          <span>&#x1f393; Superiori 14-18</span>
+          <span>&#x1f552; Lun 17:45 o Gio 16:15</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+      <div class="glass course-card reveal" data-type="riflette" data-location="milano">
+        <span class="course-badge badge-milano">Milano</span>
+        <h3>La mente che riflette</h3>
+        <p class="text-secondary text-sm">Logica, pensiero critico, comunicazione</p>
+        <div class="course-meta">
+          <span>&#x1f393; Superiori 14-18</span>
+          <span>&#x1f552; Mar 16:15</span>
+          <span>&#x23f1; 75 min/lezione</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WEEKEND -->
+<section style="background:linear-gradient(180deg,transparent,rgba(245,197,24,0.03),transparent);">
+  <div class="container">
+    <div class="section-label reveal">Weekend intensivi</div>
+    <h2 class="reveal">Corsi <span class="gradient-text">weekend</span> con Andrea Muzii</h2>
+    <p class="text-secondary reveal" style="margin-top:8px;">2 giorni intensivi (9:30-17:30). Max 20-30 posti. 450 EUR.</p>
+
+    <div class="courses-grid" style="margin-top:32px;">
+      <div class="glass course-card reveal" data-type="ricorda">
+        <span class="course-badge badge-roma">Roma</span>
+        <h3>La mente che ricorda</h3>
+        <p class="text-secondary text-sm">Weekend intensivo con Andrea Muzii</p>
+        <div class="course-meta">
+          <span>&#x1f393; Adulti 18+</span>
+          <span>&#x1f4c5; 18-19 Aprile 2026</span>
+          <span>&#x1f465; Max 20 posti</span>
+        </div>
+        <div class="course-price gradient-text">450 &euro;</div>
+        <a href="contattaci.html" class="btn btn-gold btn-sm">Blocca il tuo posto</a>
+      </div>
+
+      <div class="glass course-card reveal" data-type="impara" style="opacity:0.6;">
+        <span class="course-badge badge-roma">Roma</span><span class="course-badge badge-sold-out">SOLD OUT</span>
+        <h3>La mente che impara</h3>
+        <p class="text-secondary text-sm">Weekend medie con Andrea Muzii</p>
+        <div class="course-meta">
+          <span>&#x1f393; Medie 11-13</span>
+          <span>&#x1f4c5; 14-15 Febbraio 2026</span>
+        </div>
+        <div class="course-price" style="color:var(--text-muted);">SOLD OUT</div>
+      </div>
+
+      <div class="glass course-card reveal" data-type="impara" style="opacity:0.6;">
+        <span class="course-badge badge-roma">Roma</span><span class="course-badge badge-sold-out">SOLD OUT</span>
+        <h3>La mente che impara</h3>
+        <p class="text-secondary text-sm">Weekend superiori con Andrea Muzii</p>
+        <div class="course-meta">
+          <span>&#x1f393; Superiori 14-18</span>
+          <span>&#x1f4c5; 28 Feb - 1 Mar 2026</span>
+        </div>
+        <div class="course-price" style="color:var(--text-muted);">SOLD OUT</div>
+      </div>
+
+      <div class="glass course-card reveal" data-type="impara" style="opacity:0.6;">
+        <span class="course-badge badge-online">Online</span><span class="course-badge badge-sold-out">SOLD OUT</span>
+        <h3>La mente che impara</h3>
+        <p class="text-secondary text-sm">Weekend online medie via Zoom</p>
+        <div class="course-meta">
+          <span>&#x1f393; Medie 11-13</span>
+          <span>&#x1f4c5; 31 Gen - 1 Feb 2026</span>
+        </div>
+        <div class="course-price" style="color:var(--text-muted);">SOLD OUT</div>
+      </div>
+
+      <div class="glass course-card reveal" data-type="impara" style="opacity:0.6;">
+        <span class="course-badge badge-online">Online</span><span class="course-badge badge-sold-out">SOLD OUT</span>
+        <h3>La mente che impara</h3>
+        <p class="text-secondary text-sm">Weekend online superiori via Zoom</p>
+        <div class="course-meta">
+          <span>&#x1f393; Superiori 14-18</span>
+          <span>&#x1f4c5; 17-18 Gennaio 2026</span>
+        </div>
+        <div class="course-price" style="color:var(--text-muted);">SOLD OUT</div>
+      </div>
+
+      <div class="glass course-card reveal" data-type="ricorda" style="opacity:0.6;">
+        <span class="course-badge badge-online">Online</span><span class="course-badge badge-sold-out">SOLD OUT</span>
+        <h3>La mente che ricorda</h3>
+        <p class="text-secondary text-sm">Weekend online adulti via Zoom</p>
+        <div class="course-meta">
+          <span>&#x1f393; Adulti 18+</span>
+          <span>&#x1f4c5; 14-15 Marzo 2026</span>
+        </div>
+        <div class="course-price" style="color:var(--text-muted);">SOLD OUT</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container">
+    <div class="section-label reveal">FAQ</div>
+    <h2 class="reveal" style="text-align:center;">Domande <span class="gradient-text">frequenti</span></h2>
+    <div class="faq-list" style="margin-top:48px;">
+      <div class="faq-item reveal"><button class="faq-question">Il corso è adatto a tutti?</button><div class="faq-answer"><p>Sì, per la fascia d'età corrispondente. Per studenti con neurodivergenza o DSA, contattaci direttamente per una valutazione personalizzata.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-question">Come faccio a iscrivermi?</button><div class="faq-answer"><p>Clicca su "Blocca il tuo posto" o iscriviti di persona al centro. Puoi anche chiamarci o scriverci su WhatsApp.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-question">Posso iscrivermi a corso già iniziato?</button><div class="faq-answer"><p>No, le iscrizioni si chiudono all'inizio del corso. Ogni lezione costruisce sulla precedente, quindi è necessario partecipare dall'inizio.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-question">Dove si svolgono le lezioni?</button><div class="faq-answer"><p>Roma: Via Tommaso Salvini 31 C/D. Milano: BDC School, Via dei Fontanili 1A. Online: via Zoom (link inviato via email).</p></div></div>
+      <div class="faq-item reveal"><button class="faq-question">Su quali principi si basano le tecniche?</button><div class="faq-answer"><p>Tecniche basate su principi scientifici verificabili, combinando ricerca scientifica, applicazioni pratiche e l'esperienza diretta di Andrea Muzii come campione del mondo.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-question">Il corso online sarà registrato?</button><div class="faq-answer"><p>No, il corso si svolge interamente in diretta. È necessaria la partecipazione completa a tutte le sessioni.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="orb orb-1" style="top:auto;bottom:-200px;left:20%;"></div>
+  <div class="container">
+    <div class="cta-box glass-static reveal">
+      <h2>Non sai quale corso <span class="gradient-text">scegliere</span>?</h2>
+      <p>Chiamaci per una consulenza gratuita. Ti aiutiamo a trovare il percorso giusto per età e obiettivi.</p>
+      <div class="cta-buttons">
+        <a href="tel:+393894559363" class="btn btn-primary">&#x1f4de; Roma: +39 389 455 9363</a>
+        <a href="tel:+393931360565" class="btn btn-outline">&#x1f4de; Milano: +39 393 136 0565</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="nav-logo"><img src="https://www.accademiaatena.it/images/logo.png" alt="Accademia Atena" style="height:30px"></a><p>La prima scuola per la mente in Italia.</p><div class="footer-socials"><a href="https://www.instagram.com/accademiaatena" target="_blank">IG</a><a href="https://www.tiktok.com/@accademiaatena" target="_blank">TK</a><a href="https://youtube.com/@accademiaatena" target="_blank">YT</a><a href="https://www.linkedin.com/company/accademia-atena" target="_blank">LI</a><a href="https://www.facebook.com/profile.php?id=61579446926749" target="_blank">FB</a></div></div><div><h4>Percorsi</h4><ul class="footer-links"><li><a href="corsi.html">La mente che impara</a></li><li><a href="corsi.html">La mente che riflette</a></li><li><a href="corsi.html">La mente che ricorda</a></li></ul></div><div><h4>Accademia</h4><ul class="footer-links"><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="le-menti.html">Le menti</a></li><li><a href="recensioni.html">Recensioni</a></li></ul></div><div><h4>Contatti</h4><ul class="footer-links"><li><a href="tel:+393894559363">Roma: +39 389 455 9363</a></li><li><a href="tel:+393931360565">Milano: +39 393 136 0565</a></li><li><a href="mailto:info@accademiaatena.it">info@accademiaatena.it</a></li></ul></div></div><div class="footer-bottom"><p>&copy; 2026 Accademia Atena srl &mdash; P.IVA 18075151003</p><div><a href="https://www.iubenda.com/privacy-policy/81500105" target="_blank">Privacy</a> &middot; <a href="modulistica.html">Modulistica</a></div></div></div></footer>
+
+<script src="shared.js"></script>
+</body>
+</html>

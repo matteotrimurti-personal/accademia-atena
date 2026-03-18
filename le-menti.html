@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le menti — Accademia Atena</title>
+<link rel="icon" href="https://www.accademiaatena.it/favicon-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+<style>
+  .founder-full { display:grid; grid-template-columns:280px 1fr; gap:48px; align-items:start; padding:48px; margin-top:48px; }
+  .founder-full img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:var(--radius-lg); border:2px solid var(--glass-border); }
+  .founder-full h3 { font-size:1.6rem; margin-bottom:4px; }
+  .founder-full .role { font-size:0.8rem; color:var(--accent-2); text-transform:uppercase; letter-spacing:0.06em; font-weight:600; margin-bottom:20px; display:block; }
+  .founder-full p { color:var(--text-secondary); font-size:0.95rem; line-height:1.8; margin-bottom:12px; }
+  .achievements { list-style:none; margin-top:16px; display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .achievements li { padding:8px 0; font-size:0.85rem; color:var(--text-secondary); display:flex; align-items:center; gap:10px; }
+  .achievements li::before { content:''; width:6px; height:6px; border-radius:50%; background:var(--accent-1); flex-shrink:0; }
+  .collab-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:24px; margin-top:48px; }
+  .collab-card { padding:32px; display:flex; gap:20px; align-items:flex-start; }
+  .collab-card img { width:80px; height:80px; border-radius:50%; object-fit:cover; border:2px solid var(--glass-border); flex-shrink:0; }
+  .collab-card h3 { font-size:1.1rem; margin-bottom:4px; }
+  .collab-card .role { font-size:0.72rem; color:var(--accent-2); text-transform:uppercase; letter-spacing:0.06em; font-weight:600; margin-bottom:10px; display:block; }
+  .collab-card p { color:var(--text-secondary); font-size:0.85rem; line-height:1.6; }
+  @media (max-width:768px) {
+    .founder-full { grid-template-columns:1fr; text-align:center; }
+    .founder-full img { max-width:220px; margin:0 auto; }
+    .achievements { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar"><div class="container"><a href="index.html" class="nav-logo"><img src="https://www.accademiaatena.it/images/logo.png" alt="Accademia Atena" style="height:36px"></a><ul class="nav-links" id="navLinks"><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="le-menti.html" class="active">Le menti</a></li><li><a href="corsi.html">Corsi</a></li><li><a href="calendario.html">Calendario</a></li><li><a href="recensioni.html">Recensioni</a></li><li><a href="contattaci.html">Contatti</a></li></ul><a href="tel:+393894559363" class="btn btn-primary nav-cta desktop-only">Chiama ora</a><button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
+
+<section class="page-hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="container">
+    <div class="section-label reveal">Il team</div>
+    <h1 class="reveal">Scopri le menti dietro<br><span class="gradient-text">Accademia Atena</span></h1>
+    <p class="subtitle reveal reveal-delay-1">Fondatori, educatori e collaboratori che rendono possibile il progetto.</p>
+  </div>
+</section>
+
+<!-- ANDREA -->
+<section>
+  <div class="container">
+    <div class="section-label reveal">Fondatore</div>
+    <div class="glass-static founder-full reveal">
+      <img src="https://www.accademiaatena.it/images/andrea.jpg" alt="Andrea Muzii">
+      <div>
+        <h3>Andrea Muzii</h3>
+        <span class="role">Co-founder &amp; Direttore Didattico</span>
+        <p>Co-founder di Atena, è a capo del progetto. Ex campione del mondo di memoria e 3 volte campione europeo. Attualmente è al primo posto nel world ranking degli atleti della memoria e detiene 4 record mondiali.</p>
+        <p>Da 5 anni insegna tecniche di memoria a bambini, studenti, professionisti e imprenditori e nel 2021 avvia il suo progetto di divulgazione online con un solo obiettivo: aiutare più persone possibile a ottenere il massimo dalle proprie capacità mentali.</p>
+        <p>Atena è l'obiettivo finale del suo percorso come atleta, insegnante e divulgatore.</p>
+        <ul class="achievements">
+          <li>Campione Mondiale IAM 2019</li>
+          <li>3x Campione Europeo della Memoria</li>
+          <li>1.829 carte memorizzate in 1 ora (record mondiale)</li>
+          <li>1.202 carte in 30 minuti (record mondiale)</li>
+          <li>550 carte in 10 minuti (record mondiale)</li>
+          <li>8.594 punti IAM overall (record mondiale)</li>
+          <li>Riconosciuto dal Presidente della Repubblica</li>
+          <li>Ospite di Tu si che vales, RAI, media nazionali</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ELISA -->
+<section>
+  <div class="container">
+    <div class="glass-static founder-full reveal">
+      <img src="https://www.accademiaatena.it/images/elisa.jpg" alt="Elisa Muzii">
+      <div>
+        <h3>Elisa Muzii</h3>
+        <span class="role">Co-Fondatrice &amp; Direttrice Operativa</span>
+        <p>Co-founder e direttrice operativa di Accademia Atena. I suoi studi in sanità internazionale e healthcare management le danno una prospettiva multiculturale unica.</p>
+        <p>Responsabile dell'organizzazione e della crescita dell'Accademia, porta un background internazionale con esperienze al Karolinska Institutet in Svezia e in organizzazioni come Amnesty International.</p>
+        <ul class="achievements">
+          <li>Master al Karolinska Institutet (Svezia)</li>
+          <li>Esperienza in Amnesty International Thailand</li>
+          <li>Healthcare management e organizzazione</li>
+          <li>Cuore operativo dell'Accademia</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLABORATORI -->
+<section>
+  <div class="container">
+    <div class="section-label reveal">Il team e i collaboratori</div>
+    <h2 class="reveal">Le persone che rendono <span class="gradient-text">Atena</span> possibile</h2>
+    <div class="collab-grid">
+      <div class="glass collab-card reveal reveal-delay-1">
+        <img src="https://www.accademiaatena.it/images/raoul.jpg" alt="Raoul Clementi">
+        <div>
+          <h3>Raoul Clementi</h3>
+          <span class="role">Istruttore principale - Roma</span>
+          <p>Laureato in psicologia, specializzato in disturbi dell'apprendimento e plusdotazione cognitiva. Istruttore principale al centro di Roma. Relazioni empatiche con gli studenti.</p>
+        </div>
+      </div>
+      <div class="glass collab-card reveal reveal-delay-2">
+        <img src="https://www.accademiaatena.it/images/alessandro2.jpg" alt="Alessandro de Concini">
+        <div>
+          <h3>Alessandro de Concini</h3>
+          <span class="role">Esperto metodo di studio</span>
+          <p>Laureato in linguistica, specializzato in metodi di studio e efficienza cognitiva da oltre 10 anni tramite social, blog ed eventi. Fondatore dell'app Braynr (AI + scienze cognitive).</p>
+        </div>
+      </div>
+      <div class="glass collab-card reveal reveal-delay-3">
+        <img src="https://www.accademiaatena.it/images/hyde.jpg" alt="Hyde Magician">
+        <div>
+          <h3>Hyde Magician</h3>
+          <span class="role">Logica e creatività</span>
+          <p>Carriera 10+ anni, community di 850.000 persone online. Focus su giochi logici e puzzle. Fondatore di PlayBrain (piattaforma puzzle italiana). Contributo di creatività ai corsi di logica.</p>
+        </div>
+      </div>
+      <div class="glass collab-card reveal reveal-delay-4">
+        <img src="https://www.accademiaatena.it/images/jaki.jpg" alt="JakiDale">
+        <div>
+          <h3>JakiDale (Jacopo D'Alesio)</h3>
+          <span class="role">Tecnologo creativo</span>
+          <p>Tecnologo creativo con oltre 2 milioni di follower sui social. Porta pensiero non convenzionale e innovazione al progetto Atena.</p>
+        </div>
+      </div>
+      <div class="glass collab-card reveal">
+        <img src="https://www.accademiaatena.it/images/champions.jpg" alt="Champions' Camp">
+        <div>
+          <h3>Champions' Camp</h3>
+          <span class="role">Fabrizio Corti &amp; Andrea Martinello</span>
+          <p>20 anni di esperienza in campus estivi tematici di qualità. Imprenditori di Bologna. Collaborazione per lo sviluppo dei campus estivi tematici di Atena.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="orb orb-3"></div>
+  <div class="container">
+    <div class="cta-box glass-static reveal">
+      <h2>Vuoi conoscerci <span class="gradient-text">di persona</span>?</h2>
+      <p>Chiama per una consulenza gratuita e scopri il percorso giusto.</p>
+      <div class="cta-buttons">
+        <a href="tel:+393894559363" class="btn btn-primary">&#x1f4de; Chiama ora</a>
+        <a href="https://wa.me/393894559363" target="_blank" class="btn btn-whatsapp">&#x1f4ac; WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="nav-logo"><img src="https://www.accademiaatena.it/images/logo.png" alt="Accademia Atena" style="height:30px"></a><p>La prima scuola per la mente in Italia.</p><div class="footer-socials"><a href="https://www.instagram.com/accademiaatena" target="_blank">IG</a><a href="https://www.tiktok.com/@accademiaatena" target="_blank">TK</a><a href="https://youtube.com/@accademiaatena" target="_blank">YT</a><a href="https://www.linkedin.com/company/accademia-atena" target="_blank">LI</a><a href="https://www.facebook.com/profile.php?id=61579446926749" target="_blank">FB</a></div></div><div><h4>Percorsi</h4><ul class="footer-links"><li><a href="corsi.html">La mente che impara</a></li><li><a href="corsi.html">La mente che riflette</a></li><li><a href="corsi.html">La mente che ricorda</a></li></ul></div><div><h4>Accademia</h4><ul class="footer-links"><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="le-menti.html">Le menti</a></li><li><a href="recensioni.html">Recensioni</a></li></ul></div><div><h4>Contatti</h4><ul class="footer-links"><li><a href="tel:+393894559363">Roma: +39 389 455 9363</a></li><li><a href="tel:+393931360565">Milano: +39 393 136 0565</a></li><li><a href="mailto:info@accademiaatena.it">info@accademiaatena.it</a></li></ul></div></div><div class="footer-bottom"><p>&copy; 2026 Accademia Atena srl &mdash; P.IVA 18075151003</p><div><a href="https://www.iubenda.com/privacy-policy/81500105" target="_blank">Privacy</a> &middot; <a href="modulistica.html">Modulistica</a></div></div></div></footer>
+
+<script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chi siamo — Accademia Atena</title>
+<link rel="icon" href="https://www.accademiaatena.it/favicon-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+<style>
+  .mascot-section { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+  .mascot-section img { width:100%; max-width:400px; border-radius:var(--radius-lg); }
+  .pillars-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; margin-top:48px; }
+  .pillar-card { padding:36px; display:flex; gap:20px; align-items:flex-start; }
+  .pillar-card .icon { flex-shrink:0; width:48px; height:48px; border-radius:14px; background:linear-gradient(135deg,rgba(124,92,252,0.15),rgba(56,189,248,0.08)); display:flex; align-items:center; justify-content:center; font-size:1.3rem; }
+  .pillar-card p { color:var(--text-secondary); font-size:0.9rem; }
+  .founders-preview { display:grid; grid-template-columns:repeat(2,1fr); gap:32px; margin-top:48px; }
+  .founder-preview-card { padding:40px; text-align:center; }
+  .founder-preview-card img { width:120px; height:120px; border-radius:50%; object-fit:cover; border:3px solid var(--glass-border); margin-bottom:20px; }
+  .founder-preview-card h3 { margin-bottom:4px; }
+  .founder-preview-card .role { font-size:0.78rem; color:var(--accent-2); text-transform:uppercase; letter-spacing:0.06em; font-weight:600; margin-bottom:14px; }
+  .founder-preview-card p { color:var(--text-secondary); font-size:0.9rem; line-height:1.6; }
+  .courses-duo { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; margin-top:48px; }
+  .course-duo-card { padding:40px; position:relative; overflow:hidden; }
+  .course-duo-card::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; }
+  .course-duo-card:first-child::before { background:var(--gradient-hero); }
+  .course-duo-card:last-child::before { background:var(--gradient-cool); }
+  .course-duo-card h3 { margin-bottom:8px; font-size:1.3rem; }
+  .course-duo-card .tag { display:inline-block; padding:5px 14px; border-radius:100px; font-size:0.72rem; font-weight:600; letter-spacing:0.04em; margin-bottom:16px; }
+  .course-duo-card:first-child .tag { background:rgba(124,92,252,0.15); color:var(--accent-1); }
+  .course-duo-card:last-child .tag { background:rgba(56,189,248,0.15); color:var(--accent-3); }
+  .course-duo-card p { color:var(--text-secondary); font-size:0.92rem; line-height:1.7; margin-bottom:12px; }
+  .course-duo-card ul { list-style:none; margin-top:12px; }
+  .course-duo-card ul li { padding:5px 0; font-size:0.88rem; color:var(--text-secondary); display:flex; align-items:center; gap:10px; }
+  .course-duo-card ul li::before { content:''; width:6px; height:6px; border-radius:50%; background:var(--accent-1); flex-shrink:0; }
+  @media (max-width:768px) {
+    .mascot-section { grid-template-columns:1fr; text-align:center; }
+    .mascot-section img { max-width:280px; margin:0 auto; }
+    .pillars-grid, .founders-preview, .courses-duo { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar"><div class="container"><a href="index.html" class="nav-logo"><img src="https://www.accademiaatena.it/images/logo.png" alt="Accademia Atena" style="height:36px"></a><ul class="nav-links" id="navLinks"><li><a href="chi-siamo.html" class="active">Chi siamo</a></li><li><a href="le-menti.html">Le menti</a></li><li><a href="corsi.html">Corsi</a></li><li><a href="calendario.html">Calendario</a></li><li><a href="recensioni.html">Recensioni</a></li><li><a href="contattaci.html">Contatti</a></li></ul><a href="tel:+393894559363" class="btn btn-primary nav-cta desktop-only">Chiama ora</a><button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="container">
+    <div class="section-label reveal">Chi siamo</div>
+    <h1 class="reveal">Accademia Atena<br><span class="gradient-text">Le menti del futuro</span></h1>
+    <p class="subtitle reveal reveal-delay-1">Dove ogni studente è libero di esprimere il proprio potenziale e imparare a pensare con la propria testa, a comunicare con autenticità e a costruire il proprio futuro con fiducia e consapevolezza.</p>
+  </div>
+</section>
+
+<!-- PERCHE' ATENA -->
+<section>
+  <div class="container">
+    <div class="mascot-section">
+      <div>
+        <div class="section-label reveal">Perché esiste Atena</div>
+        <h2 class="reveal">Ogni giorno vediamo ragazzi brillanti non riuscire a esprimere appieno <span class="gradient-text">le proprie capacità</span>.</h2>
+        <p class="text-secondary reveal reveal-delay-1" style="margin-top:20px;font-size:1.05rem;line-height:1.8;">Alcuni perdono fiducia verso la scuola e smettono di studiare, altri studiano dalla mattina alla sera e hanno voti ottimi, ma vivono con un'ansia da prestazione insostenibile.</p>
+        <p class="text-secondary reveal reveal-delay-2" style="margin-top:16px;font-size:1.05rem;line-height:1.8;">Ogni studente ha una storia personale unica, ma due aspetti li accomunano tutti: il potenziale incredibile che hanno come individui e la mancanza degli strumenti adatti per tirarlo fuori.</p>
+        <p class="text-secondary reveal reveal-delay-3" style="margin-top:16px;font-size:1.05rem;line-height:1.8;">Atena è il nostro desiderio di risolvere questo grande problema. È la prima scuola per la mente per bambini e ragazzi fondata da un campione del mondo di memoria: Andrea Muzii. Il luogo in cui le capacità mentali di ogni studente vengono valorizzate.</p>
+        <p class="reveal reveal-delay-4" style="margin-top:20px;font-size:1.15rem;font-weight:600;font-style:italic;">Atena è dove nascono le menti del futuro.</p>
+      </div>
+      <div class="reveal reveal-delay-2" style="text-align:center;">
+        <img src="https://www.accademiaatena.it/images/civetta_chisiamo.png" alt="Mascotte Atena - La civetta" style="max-width:320px;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIONE -->
+<section style="background:linear-gradient(180deg,transparent,rgba(124,92,252,0.03),transparent);">
+  <div class="container" style="text-align:center;">
+    <div class="section-label reveal">La nostra visione</div>
+    <h2 class="reveal">Il nostro sogno più grande</h2>
+    <div class="glass-static" style="padding:48px;margin-top:40px;border-radius:var(--radius-lg);position:relative;overflow:hidden;" class="reveal reveal-delay-1">
+      <div style="position:absolute;top:0;left:0;width:100%;height:4px;background:var(--gradient-hero);"></div>
+      <blockquote style="font-size:clamp(1.2rem,2vw,1.5rem);font-style:italic;line-height:1.7;max-width:700px;margin:0 auto;" class="reveal">"Vogliamo creare generazioni capaci di pensare con la propria testa, di far valere le proprie idee e di collaborare per costruire un mondo migliore."</blockquote>
+      <p style="margin-top:24px;font-size:0.95rem;color:var(--text-secondary);max-width:650px;margin-left:auto;margin-right:auto;line-height:1.7;" class="reveal reveal-delay-1">Guidiamo bambini e ragazzi a diventare individui autonomi e persone consapevoli, attraverso percorsi basati sulle evidenze neuroscientifiche più solide, la pedagogia attiva e l'apprendimento strategico.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 PILASTRI -->
+<section>
+  <div class="container">
+    <div class="section-label reveal">Come vogliamo raggiungerlo</div>
+    <h2 class="reveal">I quattro <span class="gradient-text">pilastri</span></h2>
+    <div class="pillars-grid">
+      <div class="glass pillar-card reveal reveal-delay-1"><div class="icon">&#x1f4ac;</div><div><h3>Didattica moderna</h3><p>No lezioni frontali. Sì dialogo, confronto, lavoro di gruppo, errore e feedback personale. I ragazzi imparano facendo.</p></div></div>
+      <div class="glass pillar-card reveal reveal-delay-2"><div class="icon">&#x1f9ea;</div><div><h3>Approccio laboratoriale</h3><p>Giochi, laboratori, sfide di gruppo, dibattiti, confronti. 1g di pratica pesa sempre di più di 1kg di teoria.</p></div></div>
+      <div class="glass pillar-card reveal reveal-delay-3"><div class="icon">&#x1f393;</div><div><h3>Docenti specializzati</h3><p>Formati in comunicazione, psicologia, logica e apprendimento efficace. Empatici e disponibili con ogni studente.</p></div></div>
+      <div class="glass pillar-card reveal reveal-delay-4"><div class="icon">&#x1f30d;</div><div><h3>Percorsi alla portata di tutti</h3><p>Anche i bambini più piccoli possono fare propri concetti molto importanti, se presentati nel modo giusto.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DIDATTICA -->
+<section>
+  <div class="container" style="text-align:center;">
+    <div class="section-label reveal">La nostra didattica</div>
+    <h2 class="reveal">I primi centri per la mente <span class="gradient-text">in Italia</span></h2>
+    <p class="text-secondary reveal reveal-delay-1" style="max-width:700px;margin:16px auto 0;font-size:1.05rem;line-height:1.8;">I centri per la mente di Atena sono i primi luoghi in Italia in cui bambini e ragazzi possono sviluppare l'amore per la conoscenza e potenziare le proprie abilità mentali fin da giovanissimi.</p>
+  </div>
+</section>
+
+<!-- 2 CORSI -->
+<section>
+  <div class="container">
+    <div class="section-label reveal">I percorsi</div>
+    <h2 class="reveal">Due corsi. <span class="gradient-text">Un obiettivo.</span></h2>
+    <div class="courses-duo">
+      <div class="glass course-duo-card reveal reveal-delay-1">
+        <span class="tag">Metodo di studio + Tecniche di memoria</span>
+        <h3>La mente che impara</h3>
+        <p>Tecniche di memoria e metodo di studio evidence-based per affrontare la scuola in modo efficace, stimolante e sostenibile.</p>
+        <ul>
+          <li>Memorizzare parole, formule, testi, poesie in pochi minuti</li>
+          <li>Metodo di studio completo: leggere, comprendere, rielaborare, fissare</li>
+          <li>Ritrovare la curiosità e il piacere di imparare</li>
+          <li>Affrontare ogni prova con sicurezza</li>
+        </ul>
+        <a href="corsi.html" class="btn btn-primary btn-sm" style="margin-top:20px;">Scopri gli orari &rarr;</a>
+      </div>
+      <div class="glass course-duo-card reveal reveal-delay-2">
+        <span class="tag">Logica + Pensiero critico + Comunicazione</span>
+        <h3>La mente che riflette</h3>
+        <p>15 ore di laboratori, giochi, dibattiti e sfide con strategie evidence-based di pensiero critico e comunicazione efficace.</p>
+        <ul>
+          <li>Crescita personale e fiducia in sé stessi</li>
+          <li>Relazioni sane e comunicazione assertiva</li>
+          <li>Pensiero agile: problem-solving, pensiero laterale</li>
+          <li>Imparare a farsi le domande giuste</li>
+        </ul>
+        <a href="corsi.html" class="btn btn-primary btn-sm" style="margin-top:20px;">Scopri gli orari &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FONDATORI PREVIEW -->
+<section>
+  <div class="container" style="text-align:center;">
+    <div class="section-label reveal">I fondatori</div>
+    <h2 class="reveal">Le menti dietro <span class="gradient-text">Atena</span></h2>
+    <div class="founders-preview">
+      <div class="glass founder-preview-card reveal reveal-delay-1">
+        <img src="https://www.accademiaatena.it/images/andrea.jpg" alt="Andrea Muzii">
+        <h3>Andrea Muzii</h3>
+        <div class="role">Fondatore &amp; Direttore Didattico</div>
+        <p>Co-founder di Atena, è a capo del progetto. Ex campione del mondo di memoria e 3 volte campione europeo. Primo posto nel world ranking degli atleti della memoria, detiene 4 record mondiali. Da 5 anni insegna tecniche di memoria.</p>
+      </div>
+      <div class="glass founder-preview-card reveal reveal-delay-2">
+        <img src="https://www.accademiaatena.it/images/elisa.jpg" alt="Elisa Muzii">
+        <h3>Elisa Muzii</h3>
+        <div class="role">Co-Fondatrice &amp; COO</div>
+        <p>Co-founder e direttrice operativa. Studi in sanità internazionale e healthcare management. Prospettiva multiculturale e gestione operativa dell'Accademia.</p>
+      </div>
+    </div>
+    <a href="le-menti.html" class="btn btn-outline" style="margin-top:40px;">Scopri tutto il team &rarr;</a>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="orb orb-1" style="top:auto;bottom:-200px;left:20%;"></div>
+  <div class="container">
+    <div class="cta-box glass-static reveal">
+      <h2>Pronto a scoprire cosa può fare <span class="gradient-text">la tua mente</span>?</h2>
+      <p>Organizza una chiamata con noi per chiarire qualsiasi dubbio.</p>
+      <div class="cta-buttons">
+        <a href="tel:+393894559363" class="btn btn-primary">&#x1f4de; Chiama ora</a>
+        <a href="https://wa.me/393894559363" target="_blank" rel="noopener" class="btn btn-whatsapp">&#x1f4ac; WhatsApp</a>
+        <a href="contattaci.html" class="btn btn-outline">&#x2709; Scrivici</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="nav-logo"><img src="https://www.accademiaatena.it/images/logo.png" alt="Accademia Atena" style="height:30px"></a><p>La prima scuola per la mente in Italia.</p><div class="footer-socials"><a href="https://www.instagram.com/accademiaatena" target="_blank">IG</a><a href="https://www.tiktok.com/@accademiaatena" target="_blank">TK</a><a href="https://youtube.com/@accademiaatena" target="_blank">YT</a><a href="https://www.linkedin.com/company/accademia-atena" target="_blank">LI</a><a href="https://www.facebook.com/profile.php?id=61579446926749" target="_blank">FB</a></div></div><div><h4>Percorsi</h4><ul class="footer-links"><li><a href="corsi.html">La mente che impara</a></li><li><a href="corsi.html">La mente che riflette</a></li><li><a href="corsi.html">La mente che ricorda</a></li></ul></div><div><h4>Accademia</h4><ul class="footer-links"><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="le-menti.html">Le menti</a></li><li><a href="recensioni.html">Recensioni</a></li></ul></div><div><h4>Contatti</h4><ul class="footer-links"><li><a href="tel:+393894559363">Roma: +39 389 455 9363</a></li><li><a href="tel:+393931360565">Milano: +39 393 136 0565</a></li><li><a href="mailto:info@accademiaatena.it">info@accademiaatena.it</a></li></ul></div></div><div class="footer-bottom"><p>&copy; 2026 Accademia Atena srl &mdash; P.IVA 18075151003</p><div><a href="https://www.iubenda.com/privacy-policy/81500105" target="_blank">Privacy</a> &middot; <a href="modulistica.html">Modulistica</a></div></div></div></footer>
+
+<script src="shared.js"></script>
+</body>
+</html>
